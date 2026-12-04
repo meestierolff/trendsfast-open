@@ -32,7 +32,7 @@ console.log(result.result_id, result.usage.credits_charged);
 is also sent as the `X-Credits-Charged` header. There is no `credits_used` field.
 
 Get a key by signing in with the CLI (`npx -y trendsfast-cli@latest login`) or at
-https://trendsfast.com/dashboard/api-keys. A verified account gets 100 free credits once.
+https://trendsfast.com/dashboard/api-keys. A verified account gets 50 free credits once.
 
 ## Methods
 

@@ -75,7 +75,7 @@ Cheaper reads answer from saved observations:
 | `discover` |       5 |
 
 Reading your brand's context, your balance, a quote, your history or a saved result costs
-nothing. A verified account starts with **100 free credits**.
+nothing. A verified account starts with **50 free credits** once.
 
 ## How it works
 
