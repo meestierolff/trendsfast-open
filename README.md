@@ -12,6 +12,8 @@
   <a href="https://trendsfast.com/dashboard"><b>Dashboard</b></a>
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-meestierolff-trendsfast-open-4b167d39/badge.svg)](https://www.tensorblock.co/mcp/servers/github-meestierolff-trendsfast-open-4b167d39)
+
 <p align="center">
   <a href="https://www.npmjs.com/package/trendsfast-cli"><img alt="trendsfast-cli on npm" src="https://img.shields.io/npm/v/trendsfast-cli?label=npm&color=d6291e"></a>
   <a href="https://pypi.org/project/trendsfast/"><img alt="trendsfast on PyPI" src="https://img.shields.io/pypi/v/trendsfast?label=pypi&color=14171a"></a>
